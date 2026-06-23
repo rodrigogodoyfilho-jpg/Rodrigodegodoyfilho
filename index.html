@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho Notícias - O Agro pra você!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>🌱 Agrinho Notícias</h1>
+            <p>O Agro mais divertido do Brasil!</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">Início</a></li>
+                <li><a href="#">Plantação</a></li>
+                <li><a href="#">Animais</a></li>
+                <li><a href="#">Tecnologia</a></li>
+                <li><a href="#">Sustentabilidade</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>🌾 Notícia do Dia</h2>
+            <div class="hero-card" onclick="abrirNoticia(0)">
+                <img src="https://source.unsplash.com/800x400/?farm,tractor" alt="Trator no campo">
+                <div class="hero-content">
+                    <span class="categoria">🚜 Plantação</span>
+                    <h3>Recorde de colheita de soja no Brasil!</h3>
+                    <p>Os agricultores estão comemorando: a safra de 2026 está incrível!</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="noticias">
+            <h2>📰 Últimas Notícias</h2>
+            <div class="grid">
+                <!-- Notícia 1 -->
+                <div class="card" onclick="abrirNoticia(1)">
+                    <img src="https://source.unsplash.com/400x250/?cow" alt="Vaca">
+                    <div class="card-content">
+                        <span class="categoria">🐄 Animais</span>
+                        <h3>Vacas felizes produzem mais leite!</h3>
+                        <p>Estudo mostra que música no curral aumenta a produção.</p>
+                    </div>
+                </div>
+
+                <!-- Notícia 2 -->
+                <div class="card" onclick="abrirNoticia(2)">
+                    <img src="https://source.unsplash.com/400x250/?drone,farm" alt="Drone">
+                    <div class="card-content">
+                        <span class="categoria">📱 Tecnologia</span>
+                        <h3>Drones ajudam a cuidar da lavoura</h3>
+                        <p>Novos drones detectam pragas antes que elas estraguem a plantação.</p>
+                    </div>
+                </div>
+
+                <!-- Notícia 3 -->
+                <div class="card" onclick="abrirNoticia(3)">
+                    <img src="https://source.unsplash.com/400x250/?bee,flower" alt="Abelhas">
+                    <div class="card-content">
+                        <span class="categoria">🌼 Sustentabilidade</span>
+                        <h3>Abelhas são as grandes heroínas do Agro!</h3>
+                        <p>Sem elas, muitas frutas e verduras não cresceriam.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>🌱 Feito com carinho para o Agrinho • 2026</p>
+    </footer>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="fecharModal()">×</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
